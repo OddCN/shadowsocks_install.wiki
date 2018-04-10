@@ -16,3 +16,8 @@ docker pull shadowsocks/shadowsocks-libev
 docker run -e PASSWORD=9MLSpPmNt -p1111:8388 -p1111:8388/udp -d --restart always shadowsocks/shadowsocks-libev
 ```
 
+最后看下防火墙是否开放了1111端口的tcp、udp
+```
+firewall-cmd --list-ports
+```
+

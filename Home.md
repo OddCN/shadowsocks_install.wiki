@@ -1,1 +1,1 @@
-推荐使用docker方式安装libev版
+推荐使用docker安装libev版

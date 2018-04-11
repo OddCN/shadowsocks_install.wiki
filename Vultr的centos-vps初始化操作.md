@@ -1,7 +1,7 @@
 
 # 重新设置root密码
 
-https://jitui.org/archives/78
+
 
 进入vultr的VPS控制面板，进入view console
 

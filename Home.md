@@ -1,1 +1,3 @@
-推荐使用docker安装libev版
+安装shadowsocks，推荐使用docker安装libev版
+
+安装shadowsocksR，推荐使用docker安装

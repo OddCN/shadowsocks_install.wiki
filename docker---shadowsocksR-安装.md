@@ -21,6 +21,12 @@ docker run -d --name ssr -p 1111:8388/tcp -p 1111:8388/udp jpacg/shadowsocksr -s
 firewall-cmd --list-ports
 ```
 
+如果端口未开启，开启1111端口，并重启防火墙
+```
+firewall-cmd --zone=public --add-port=1111/tcp --add-port=1111/udp --permanent
+firewall-cmd --reload
+```
+
 **以下内容可忽略**
 
 More Options

@@ -24,6 +24,9 @@ firewall-cmd --list-ports
 如果端口未开启，开启1111端口，并重启防火墙
 ```
 firewall-cmd --zone=public --add-port=1111/tcp --add-port=1111/udp --permanent
+```
+
+```
 firewall-cmd --reload
 ```
 

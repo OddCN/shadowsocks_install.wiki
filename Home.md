@@ -14,6 +14,8 @@ docker run -dt --name ss -p <your_port>:6443 mritd/shadowsocks -s "-s 0.0.0.0 -p
 
 # TCP BBR
 
+centos7
+
 ```
 rpm --import https://www.elrepo.org/RPM-GPG-KEY-elrepo.org
 rpm -Uvh http://www.elrepo.org/elrepo-release-7.0-3.el7.elrepo.noarch.rpm
